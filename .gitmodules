@@ -1,12 +1,12 @@
 [submodule "project-1"]
-	path = project-1
+	path = hybrid-search-CRAG
 	url = https://github.com/BVishal25/hybrid-search-CRAG.git
 [submodule "project-2"]
-	path = project-2
+	path = gateway-ai
 	url = https://github.com/BVishal25/gateway-ai.git
 [submodule "project-3"]
-	path = project-3
+	path = zero-trust-enterprise-agent
 	url = https://github.com/BVishal25/zero-trust-enterprise-agent.git
 [submodule "project-4"]
-	path = project-4
+	path = TrustRuntime
 	url = https://github.com/BVishal25/TrustRuntime.git
