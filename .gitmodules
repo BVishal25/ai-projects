@@ -10,3 +10,6 @@
 [submodule "TrustRuntime"]
 	path = TrustRuntime
 	url = https://github.com/BVishal25/TrustRuntime.git
+[submodule "hybrid-search-CRAG-with-eval"]
+	path = hybrid-search-CRAG-with-eval
+	url = https://github.com/BVishal25/hybrid-search-CRAG-with-eval.git
